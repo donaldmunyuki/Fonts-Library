@@ -19,3 +19,4 @@ This font directory application works for foundries, design teams, and typograph
 - Role-Based Admin Access: Email and password authentication with admin role gating. Only authorized users can create, edit, or delete fonts and foundry profiles.
 
 ## About Fonts-Library
+This font template gives you a complete typeface discovery platform that looks professional, and you don't need design or development experience to make it work.
