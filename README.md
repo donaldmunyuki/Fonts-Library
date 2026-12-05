@@ -20,3 +20,5 @@ This font directory application works for foundries, design teams, and typograph
 
 ## About Fonts-Library
 This Fonts Library Application gives you a complete typeface discovery platform that looks professional, and you don't need design or development experience to make it work. Instead of cobbling together spreadsheets, Google Fonts bookmarks, and static pages, you get a polished directory where visitors can browse, preview, and compare fonts in one place.
+
+Live specimen rendering,
