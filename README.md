@@ -24,4 +24,4 @@ This Fonts Library Application gives you a complete typeface discovery platform 
 Live specimen rendering, dynamic weight and size controls, debounced search, and responsive grid layouts. All of it done. You can focus on curating your collection and building an audience around typography.
 
 ### What's included:
-A home page with hero section and quick-collection chip strip
+A home page with hero section and quick-collection chip strip, a font detail page
