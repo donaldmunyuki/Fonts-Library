@@ -1,6 +1,8 @@
 # Fonts-Library
 This font directory application works for foundries, design teams, and typography enthusiasts who want a professional typeface showcase without months of custom development. 
 
+![Fonts Library Hero](Fonts-library-hero.png)
+
 ## Designed for
 - Foundries showcasing typeface catalogs to licensing clients.
 - Design teams organizing approved fonts across projects.
