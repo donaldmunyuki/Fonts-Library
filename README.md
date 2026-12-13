@@ -30,4 +30,4 @@ Live specimen rendering, dynamic weight and size controls, debounced search, and
 ### What's included:
 A home page with hero section and quick-collection chip strip, a font detail page with interactive type tester and character set grid, collection pages filtered by category, a foundry directory with individual foundry profiles, an about page, email/password authentication, and a full admin panel with font importer, CRUD table, and analytics. The importer lets you paste a Google Fonts URL, auto-detect weights and italics, preview the specimen, and publish in seconds.
 
-Compared to building a font directory from scratch or paying a developer to wire up Google Fonts API integrations, filtering logic,
+Compared to building a font directory from scratch or paying a developer to wire up Google Fonts API integrations, filtering logic, and an admin backend, this font template saves weeks of work.
