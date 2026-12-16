@@ -35,3 +35,4 @@ Compared to static gallery sites, you get real interactivity: visitors can test 
 
 ## Features & capabilities
 ### Live Specimen Rendering
+Each font card and detail page loads the actual typeface from Google Fonts, so visitors see real letterforms instead of static screenshots.
