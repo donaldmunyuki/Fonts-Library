@@ -32,3 +32,5 @@ A home page with hero section and quick-collection chip strip, a font detail pag
 
 Compared to building a font directory from scratch or paying a developer to wire up Google Fonts API integrations, filtering logic, and an admin backend, this font template saves weeks of work.
 Compared to static gallery sites, you get real interactivity: visitors can test any typeface with their own text, adjust weight and size sliders, and copy individual glyphs to their clipboard.
+
+##Features & capabilities
