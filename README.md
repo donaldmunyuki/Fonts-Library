@@ -41,3 +41,4 @@ Each font card and detail page loads the actual typeface from Google Fonts, so v
 Adjustable sliders on the font detail page let visitors test any available weight and font size with their own sample text in real time.
 
 ### Multi-Filter Sidebar
+Filter by category, classification, variable support, italic availability, weight range, and license type. Collapsible sections keep the interface clean.
