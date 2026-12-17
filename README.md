@@ -39,3 +39,5 @@ Each font card and detail page loads the actual typeface from Google Fonts, so v
 
 ### Weight and Size Controls
 Adjustable sliders on the font detail page let visitors test any available weight and font size with their own sample text in real time.
+
+### Multi-Filter Sidebar
