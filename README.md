@@ -44,3 +44,4 @@ Adjustable sliders on the font detail page let visitors test any available weigh
 Filter by category, classification, variable support, italic availability, weight range, and license type. Collapsible sections keep the interface clean.
 
 ### Quick-Collection Chips
+A horizontal scroll strip on the home page lets visitors jump between curated sets like Variable, Display, or Monospace without a page reload.
