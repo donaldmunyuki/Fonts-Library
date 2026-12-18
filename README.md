@@ -47,3 +47,4 @@ Filter by category, classification, variable support, italic availability, weigh
 A horizontal scroll strip on the home page lets visitors jump between curated sets like Variable, Display, or Monospace without a page reload.
 
 ### Admin Font Importer
+Paste a Google Fonts URL or family name, auto-detect weights and italics, preview the specimen, and publish directly from the admin panel.
