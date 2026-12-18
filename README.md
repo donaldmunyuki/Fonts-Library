@@ -45,3 +45,5 @@ Filter by category, classification, variable support, italic availability, weigh
 
 ### Quick-Collection Chips
 A horizontal scroll strip on the home page lets visitors jump between curated sets like Variable, Display, or Monospace without a page reload.
+
+### Admin Font Importer
