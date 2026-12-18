@@ -48,3 +48,5 @@ A horizontal scroll strip on the home page lets visitors jump between curated se
 
 ### Admin Font Importer
 Paste a Google Fonts URL or family name, auto-detect weights and italics, preview the specimen, and publish directly from the admin panel.
+
+### Character Set Grid
