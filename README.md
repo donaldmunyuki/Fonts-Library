@@ -53,3 +53,4 @@ Paste a Google Fonts URL or family name, auto-detect weights and italics, previe
 A glyph grid on each font detail page displays available characters. Hover to enlarge, click to copy a glyph to the clipboard.
 
 ### Foundry Directory
+Organize fonts by foundry with dedicated profile pages. Visitors can browse all typefaces from a specific foundry in one place.
