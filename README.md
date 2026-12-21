@@ -57,3 +57,5 @@ Organize fonts by foundry with dedicated profile pages. Visitors can browse all 
 
 ### Built-in Analytics
 Track font views, downloads, and preview events with device and referrer data. See which fonts attract the most attention without external tools.
+
+### Role-Based Admin Access
