@@ -35,8 +35,7 @@ Compared to static gallery sites, you get real interactivity: visitors can test 
 
 ## Features & capabilities
 - Live Specimen Rendering: Each font card and detail page loads the actual typeface from Google Fonts, so visitors see real letterforms instead of static screenshots.
-
-### Weight and Size Controls
+- Weight and Size Controls:
 Adjustable sliders on the font detail page let visitors test any available weight and font size with their own sample text in real time.
 
 ### Multi-Filter Sidebar
