@@ -34,7 +34,7 @@ Compared to building a font directory from scratch or paying a developer to wire
 Compared to static gallery sites, you get real interactivity: visitors can test any typeface with their own text, adjust weight and size sliders, and copy individual glyphs to their clipboard.
 
 ## Features & capabilities
-### Live Specimen Rendering
+- Live Specimen Rendering:
 Each font card and detail page loads the actual typeface from Google Fonts, so visitors see real letterforms instead of static screenshots.
 
 ### Weight and Size Controls
