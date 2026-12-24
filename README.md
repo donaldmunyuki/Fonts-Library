@@ -63,4 +63,4 @@ Email and password authentication with admin role gating. Only authorized users 
 ## Best Use Cases
 
 ### Build a Typeface Showcase for Your Foundry
-If you run a type foundry or sell fonts independently, this template becomes your public-facing catalog. Each font gets its own detail page with weight specimens, a character set grid, and download links. You control what's featured, what's new, and how fonts are categorized.
+If you run a type foundry or sell fonts independently, this template becomes your public-facing catalog. Each font gets its own detail page with weight specimens, a character set grid, and download links. You control what's featured, what's new, and how fonts are categorized. A branded font directory signals professionalism to licensing clients and design agencies browsing your work.
