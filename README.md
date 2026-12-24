@@ -61,3 +61,5 @@ Email and password authentication with admin role gating. Only authorized users 
 ![Fonts-library-foundries](Fonts-library-foundries.png)
 
 ## Best Use Cases
+
+### Build a Typeface Showcase for Your Foundry
