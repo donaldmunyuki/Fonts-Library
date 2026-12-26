@@ -38,8 +38,7 @@ Compared to static gallery sites, you get real interactivity: visitors can test 
 - Weight and Size Controls: Adjustable sliders on the font detail page let visitors test any available weight and font size with their own sample text in real time.
 - Multi-Filter Sidebar: Filter by category, classification, variable support, italic availability, weight range, and license type. Collapsible sections keep the interface clean.
 - Quick-Collection Chips: A horizontal scroll strip on the home page lets visitors jump between curated sets like Variable, Display, or Monospace without a page reload.
-
-### Admin Font Importer
+- Admin Font Importer:
 Paste a Google Fonts URL or family name, auto-detect weights and italics, preview the specimen, and publish directly from the admin panel.
 
 ### Character Set Grid
