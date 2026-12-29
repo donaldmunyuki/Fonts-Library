@@ -45,8 +45,7 @@ Compared to static gallery sites, you get real interactivity: visitors can test 
 Organize fonts by foundry with dedicated profile pages. Visitors can browse all typefaces from a specific foundry in one place.
 
 - Built-in Analytics: Track font views, downloads, and preview events with device and referrer data. See which fonts attract the most attention without external tools.
-- Role-Based Admin Access:
-Email and password authentication with admin role gating. Only authorized users can create, edit, or delete fonts and foundry profiles.
+- Role-Based Admin Access: Email and password authentication with admin role gating. Only authorized users can create, edit, or delete fonts and foundry profiles.
 
 ![Fonts-library-foundries](Fonts-library-foundries.png)
 
