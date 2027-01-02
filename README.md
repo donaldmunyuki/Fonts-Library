@@ -57,4 +57,3 @@ If you run a type foundry or sell fonts independently, this template becomes you
 ### Launch a Font Curation Blog or Resource
 Typography bloggers and design educators can use the collection system to group fonts by style, mood, or project type. The quick-collection chips on the home page let visitors jump between curated sets like "Variable Fonts" or "Geometric Sans" without navigating away. Pair this with content about type pairing or branding to drive organic search traffic and build an email list.
 
-### Create an Internal Font Library for Your Design Team
