@@ -52,7 +52,9 @@ Organize fonts by foundry with dedicated profile pages. Visitors can browse all 
 ## Best Use Cases
 
 ### Build a Typeface Showcase for Your Foundry
-If you run a type foundry or sell fonts independently, this template becomes your public-facing catalog. Each font gets its own detail page with weight specimens, a character set grid, and download links. You control what's featured, what's new, and how fonts are categorized. A branded font directory signals professionalism to licensing clients and design agencies browsing your work.
+- If you run a type foundry or sell fonts independently, this template becomes your public-facing catalog. 
+Each font gets its own detail page with weight specimens, a character set grid, and download links. 
+You control what's featured, what's new, and how fonts are categorized. A branded font directory signals professionalism to licensing clients and design agencies browsing your work.
 
 ### Launch a Font Curation Blog or Resource
 Typography bloggers and design educators can use the collection system to group fonts by style, mood, or project type. The quick-collection chips on the home page let visitors jump between curated sets like "Variable Fonts" or "Geometric Sans" without navigating away. Pair this with content about type pairing or branding to drive organic search traffic and build an email list.
